@@ -1,6 +1,6 @@
 {
     "name":        "kohana/coding-standards",
-    "type":        "library",
+    "type": "phpcodesniffer-standard",
     "description": "PHP_CodeSniffer rules for the Kohana Framework coding style",
     "keywords":    ["kohana", "code standard", "coding stanards", "code style", "standards", "phpcs"],
     "homepage":    "https://github.com/kohana/coding-standards",
